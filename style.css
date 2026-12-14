@@ -1,0 +1,27 @@
+:root{
+    --couleur-principale:#22223b;
+    --couleur-de-fond:#f2e9e4;
+    --police:Arial, sans-serif;
+}
+
+body{
+    font-family: var(--police);
+    background-color: var(--couleur-de-fond);
+}
+
+header{
+    background-color: var(--couleur-principale);
+    color: var(--couleur-de-fond);
+}
+
+article{
+    border: 1px solid gray;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+
